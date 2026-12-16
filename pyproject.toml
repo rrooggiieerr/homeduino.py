@@ -17,7 +17,7 @@ exclude = [
 [project]
 name = "homeduino"
 dynamic = ["version"]
-license = "GPLv3"
+license = "GPL-3.0-or-later"
 authors = [
     { name="Rogier van Staveren", email="rogier@batoid.com" }
 ]
