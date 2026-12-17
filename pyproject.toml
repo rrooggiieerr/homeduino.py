@@ -38,7 +38,7 @@ classifiers = [
 ]
 dependencies = [
     "serialx>=1.15.0",
-    "rfcontrolpy>=0.0.12"
+    "rfcontrolpy>=0.0.13"
 ]
 
 [project.urls]
